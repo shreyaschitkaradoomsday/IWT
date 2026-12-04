@@ -1,0 +1,30 @@
+<!-- Question: Write an HTML and CSS program to demonstrate CSS transitions (transition-property, duration, timing-function, delay) on hover to animate color, background-color, and width. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition</title>
+    <style>
+        .box {
+            transition-property: color, background-color, width;
+            color: #000000;
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+            transition-delay: 3s;
+            background-color: #bced91;
+            width: 3em;
+        }
+        .box:hover {
+            color: #FFFFFF;
+            background-color: #4f94e2;
+            width: 3.6em;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        lol
+    </div>
+</body>
+</html>

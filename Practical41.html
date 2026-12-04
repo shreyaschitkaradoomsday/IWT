@@ -1,0 +1,76 @@
+<!-- Question: Write an HTML and CSS program to demonstrate CSS Flexbox (flex-wrap, justify-content, align-items, order, flex-grow), responsive media queries (@media), a navigation bar, and the <picture> element. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container {
+        display: flex;
+        background-color: lightgray;
+        flex-direction: row;
+        flex-wrap: wrap-reverse;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .box {
+        background-color: steelblue;
+        color: white;
+        padding: 20px;
+        margin: 10px;
+        
+    }
+    @media(max-width: 600px){
+        h1{font-size: 25px;}
+        p{font-size: 16px;}
+    }
+    .navbar {display: flex; background-color: navy;}
+    .navbar a {color: white; padding: 15px; text-decoration: none;}
+      @media (max-width: 600px) {
+        .navbar {flex-direction: column;}
+        body{background-color: cyan;}
+      }
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box"> shiva </div>
+    <div class="box"> arsh </div>
+    <div class="box">angad</div>
+    <div class="box">satyam</div>
+    <div class="box">jatin</div>
+    </div><hr>
+
+    <div class="container">
+        <div class = "box" style="order: 3">1</div>
+        <div class = "box" style="order: 2">2</div>
+        <div class = "box" style="order: 4">3</div>
+        <div class = "box" style="order: 1">4</div>
+    </div><hr>
+    <div class="container">
+        <div class = "box" style="flex-grow: 3">1</div>
+        <div class = "box" style="flex-grow: 2">2</div>
+        <div class = "box" style="flex-grow: 4">3</div>
+        <div class = "box" style="flex-grow: 1">4</div>
+    </div>
+    <picture>
+        <source srcset="data:image/jpeg;base64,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" media="(max-width: 500px)">
+        <source srcset = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8KVK_wEtROMElvSd91aaZHA_VG9UPdsdusgnpRBl4ug&s=10" media="(max-width:600px)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8KVK_wEtROMElvSd91aaZHA_VG9UPdsdusgnpRBl4ug&s=10" alt="flowers">
+    </picture>
+    <h1 class = "navbar">WELCOME TO CH</h1>
+    <p> boom bomb </p>
+    <div class = "navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+
+    
+</body>
+</html>

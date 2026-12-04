@@ -1,0 +1,38 @@
+<!-- Question: Write an HTML and CSS program to create a form grouped with <fieldset> and <legend> (including text, email, and date inputs) and a styled circular/rounded div container. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fieldset Form</title>
+    <style>
+        #gra {
+            background-image: url(chitchuch.png);
+        }
+        div {
+            height: 200px;
+            width: 50%;
+            background-color: aqua;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <form action="/action_page.php" id="gra">
+        <fieldset>
+            <legend>personalia:</legend>
+            <label for="fname">first name</label>
+            <input type="text" id="fname" name="fname"><br><br>
+            <label for="lname">last name:</label>
+            <input type="text" id="lname" name="lname"><br><br>
+            <label for="email">email:</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="birthday">birthday:</label>
+            <input type="date" id="birthday" name="birthday"><br><br>
+        </fieldset>
+    </form>
+    <div>
+        <h1> CHITKARA NON-MANAGABLE UNIVERSITY </h1>
+    </div>
+</body>
+</html>

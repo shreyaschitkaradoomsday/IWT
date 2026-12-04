@@ -1,0 +1,27 @@
+<!-- Question: Write an HTML and CSS program to demonstrate CSS transform: translate() by positioning a child box inside a bordered wrapper container. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform Translate Box</title>
+    <style>
+        .box-wrap {
+            width: 6em;
+            height: 6em;
+            border: 5px solid red;
+        }
+        .box {
+            height: 3em;
+            width: 3em;
+            transform: translate(3em, 3em);
+            background: #bced91;
+        }
+    </style>
+</head>
+<body>
+    <div class="box-wrap">
+        <div class="box"></div>
+    </div>
+</body>
+</html>

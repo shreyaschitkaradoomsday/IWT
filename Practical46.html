@@ -1,0 +1,57 @@
+<!-- Question: Write an HTML and CSS program to create a continuously rotating 3D cube with six colored faces using transform-style: preserve-3d, rotateX/rotateY/translateZ, and @keyframes animation. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Rotating Cube</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: #b30505;
+        }
+        .cube {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            transform-style: preserve-3d;
+            animation: rotate 5s infinite linear;
+        }
+        .face {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #fff;
+            text-align: center;
+            line-height: 150px;
+            font-size: 20px;
+            color: #fff;
+        }
+        .front { transform: translateZ(75px); background: red; }
+        .back { transform: rotateY(180deg) translateZ(75px); background: blue; }
+        .right { transform: rotateY(90deg) translateZ(75px); background: green; }
+        .left { transform: rotateY(-90deg) translateZ(75px); background: yellow; color: #000; }
+        .top { transform: rotateX(90deg) translateZ(75px); background: mediumaquamarine; }
+        .bottom { transform: rotateX(-90deg) translateZ(75px); background: lightsalmon; }
+        @keyframes rotate {
+            from { transform: rotateX(0deg) rotateY(0deg); }
+            to { transform: rotateX(360deg) rotateY(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="cube">
+        <div class="face front"> arsh </div>
+        <div class="face back"> satyam </div>
+        <div class="face right"> jatin </div>
+        <div class="face left"> priyanshu </div>
+        <div class="face top"> ridhima </div>
+        <div class="face bottom"> sam </div>
+    </div>
+</body>
+</html>
