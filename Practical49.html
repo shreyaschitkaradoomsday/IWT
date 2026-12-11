@@ -1,0 +1,40 @@
+<!-- Aim: Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files. -->
+<!-- Experiment 22: Static Website Ready for GitHub Pages Deployment -->
+<!--
+  GITHUB PAGES DEPLOYMENT STEPS:
+  1. Create a public GitHub repository (e.g., iwt-portfolio).
+  2. Upload index.html and assets to the root of the 'main' branch:
+       git init
+       git add .
+       git commit -m "Initial static website commit"
+       git branch -M main
+       git remote add origin https://github.com/<username>/iwt-portfolio.git
+       git push -u origin main
+  3. Open Repository Settings -> Pages -> Build and deployment -> Source: "Deploy from a branch" -> Branch: "main" (/root) -> Save.
+  4. Access live site at: https://<username>.github.io/iwt-portfolio/
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Pages Deployed Website - 26CSE0106</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f8fafc; color: #1e293b; text-align: center; }
+    header { background: #111827; color: #fff; padding: 40px 20px; }
+    main { max-width: 720px; margin: 30px auto; background: #fff; padding: 25px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .badge { background: #16a34a; color: #fff; padding: 5px 12px; border-radius: 20px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">LIVE ON GITHUB PAGES</span>
+    <h1>Student Web Portfolio</h1>
+    <p>Course: Introduction to Web Technologies (26CSE0106)</p>
+  </header>
+  <main>
+    <h2>Static Deployment Verified</h2>
+    <p>This <code>index.html</code> file is configured at the repository root with relative paths for seamless hosting on GitHub Pages.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!-- Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance. -->
+<!-- Experiment 21: Performance-Optimized & Cross-Browser Responsive Event Webpage -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimized College Event Webpage</title>
+  <!-- Consolidated & Minified Critical CSS -->
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,sans-serif;line-height:1.5;color:#111}
+    header{background:#0f172a;color:#fff;padding:24px;text-align:center}
+    .container{max-width:960px;margin:20px auto;padding:0 16px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    img,video{width:100%;height:auto;border-radius:8px;display:block}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TechFest 2026 &mdash; Fast &amp; Responsive Edition</h1>
+  </header>
+
+  <main class="container">
+    <h2>Optimized Image Gallery (Lazy Loading + Explicit Dimensions)</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x240.png?text=Hackathon+Arena"
+           alt="Hackathon Arena" width="400" height="240" loading="lazy" decoding="async">
+      <img src="https://via.placeholder.com/400x240.png?text=Robotics+Expo"
+           alt="Robotics Expo" width="400" height="240" loading="lazy" decoding="async">
+    </div>
+
+    <h2>Optimized Media (preload="none" to Save Initial Bandwidth)</h2>
+    <video controls preload="none" poster="https://via.placeholder.com/640x320.png?text=Click+to+Play+Event+Video" width="640" height="320">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+  </main>
+</body>
+</html>
